@@ -9,7 +9,9 @@ export default function Breadcrumb({categoryFilter, levelFilter, onCategoryChang
     segments.push({key: 'category', label: categoryFilter, active: !levelFilter, onClick: () => {onLevelChange?.(null);}});
   };
 
-  if (levelFilter){segments.push({key: 'level', label: levelFilter, active: true, onClick: null});};
+  if (levelFilter){
+    segments.push({key: 'level', label: levelFilter, active: true, onClick: null});
+  };
 
   return(
     <nav className="breadcrumb" aria-label="Ruta de navegación">

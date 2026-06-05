@@ -7,8 +7,8 @@ export default function Footer(){
         <div className="site-footer_col site-footer_col--left">
           <p className="site-footer_title">Contacto</p>
           <ul className="site-footer_list" aria-label="Información de contacto">
-            <li><a className="site-footer_link" href="mailto:soporte@plataformaeducativa.com">soporte@plataformaeducativa.com</a></li>
-            <li><a className="site-footer_link" href="tel:+525512345678">+52 123 456 7890</a></li>
+            <li><a className="site-footer_text">soporte@plataformaeducativa.com</a></li>
+            <li><a className="site-footer_text">+52 123 456 7890</a></li>
             <li><span className="site-footer_text">Av. Ejemplo, San Luis Río Colorado, Sonora</span></li>
           </ul>
         </div>
